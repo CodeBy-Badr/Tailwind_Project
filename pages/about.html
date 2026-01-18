@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Nexus</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #667eea;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+        
+        .stat-box {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="scroll-smooth bg-white">
+    
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-hero rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">TF</span>
+                    </div>
+                    <a href="../index.html" class="font-bold text-xl gradient-text">Nexus</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="nav-link text-gray-700 hover:text-purple-600">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-purple-600">Services</a>
+                    <a href="about.html" class="nav-link text-purple-600 font-semibold">About</a>
+                    <a href="blog.html" class="nav-link text-gray-700 hover:text-purple-600">Blog</a>
+                    <a href="pricing.html" class="nav-link text-gray-700 hover:text-purple-600">Pricing</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-purple-600">Contact</a>
+                </div>
+                
+                <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-purple-600 to-pink-600 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold text-white mb-4">About Nexus</h1>
+            <p class="text-xl text-purple-100">Transforming businesses through innovative digital solutions</p>
+        </div>
+    </section>
+    
+    <!-- Our Story -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-6">Our Story</h2>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Founded in 2020, TechFlow was born from a simple vision: to help businesses leverage technology to achieve extraordinary growth. Our team of passionate developers, designers, and strategists came together with a shared commitment to excellence.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4">
+                        Starting as a small startup, we've grown to become a trusted partner for businesses of all sizes. From startups to Fortune 500 companies, our clients trust us to deliver innovative solutions that drive real results.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        Today, we continue to push boundaries and explore new possibilities in digital transformation, always keeping our clients' success at the forefront of everything we do.
+                    </p>
+                </div>
+                
+                <div data-aos="fade-left" class="relative">
+                    <div class="w-full h-96 bg-gradient-to-br from-purple-400 to-pink-400 rounded-2xl opacity-20"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-6xl">🎯</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Statistics -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="stat-box" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="stat-number mb-2">500+</div>
+                    <p class="text-gray-600 text-lg">Successful Projects</p>
+                </div>
+                
+                <div class="stat-box" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="stat-number mb-2">150+</div>
+                    <p class="text-gray-600 text-lg">Happy Clients</p>
+                </div>
+                
+                <div class="stat-box" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="stat-number mb-2">50+</div>
+                    <p class="text-gray-600 text-lg">Team Members</p>
+                </div>
+                
+                <div class="stat-box" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="stat-number mb-2">4.9★</div>
+                    <p class="text-gray-600 text-lg">Client Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Our Values -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Core Values</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    These principles guide everything we do
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Value 1 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="0">
+                    <div class="text-5xl mb-4">🚀</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Innovation</h3>
+                    <p class="text-gray-600">We constantly push boundaries and explore new technologies to deliver cutting-edge solutions.</p>
+                </div>
+                
+                <!-- Value 2 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-5xl mb-4">🤝</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Collaboration</h3>
+                    <p class="text-gray-600">We believe in strong partnerships with our clients, working as an extension of their team.</p>
+                </div>
+                
+                <!-- Value 3 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-5xl mb-4">⭐</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Excellence</h3>
+                    <p class="text-gray-600">Quality is not an afterthought. We deliver exceptional results that exceed expectations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Team -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Our Leadership Team</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Experienced professionals dedicated to your success
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Team Member 1 -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-sm" data-aos="fade-up" data-aos-delay="0">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-400 flex items-center justify-center text-6xl">
+                        👨‍💼
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">John Smith</h3>
+                        <p class="text-purple-600 font-semibold mb-3">CEO & Founder</p>
+                        <p class="text-gray-600 text-sm">15+ years in tech leadership and digital transformation.</p>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-cyan-400 flex items-center justify-center text-6xl">
+                        👩‍💻
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Sarah Johnson</h3>
+                        <p class="text-purple-600 font-semibold mb-3">CTO</p>
+                        <p class="text-gray-600 text-sm">Expert in full-stack development and architecture.</p>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-emerald-400 flex items-center justify-center text-6xl">
+                        👨‍🎨
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Michael Chen</h3>
+                        <p class="text-purple-600 font-semibold mb-3">Design Director</p>
+                        <p class="text-gray-600 text-sm">Award-winning designer passionate about user experience.</p>
+                    </div>
+                </div>
+                
+                <!-- Team Member 4 -->
+                <div class="card-hover bg-white rounded-xl overflow-hidden shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-400 flex items-center justify-center text-6xl">
+                        👩‍📊
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-1">Emily Davis</h3>
+                        <p class="text-purple-600 font-semibold mb-3">Business Director</p>
+                        <p class="text-gray-600 text-sm">Strategic thinker focused on business growth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Call to Action -->
+    <section class="py-20 bg-gradient-to-r from-purple-600 to-pink-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <h2 class="text-4xl font-bold text-white mb-6">Let's Work Together</h2>
+            <p class="text-xl text-purple-100 mb-8">
+                Join the hundreds of businesses already transforming with TechFlow.
+            </p>
+            <a href="contact.html" class="inline-block bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                Get in Touch
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div data-aos="fade-up">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold">TF</span>
+                        </div>
+                        <span class="font-bold text-lg">Nexus</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Transforming businesses through innovative digital solutions.
+                    </p>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="font-bold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition">Security</a></li>
+                        <li><a href="#" class="hover:text-white transition">Status</a></li>
+                    </ul>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privacy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms</a></li>
+                        <li><a href="#" class="hover:text-white transition">Cookies</a></li>
+                        <li><a href="#" class="hover:text-white transition">License</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-gray-400">© 2026 Nexus. All rights reserved.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">f</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">𝕏</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">in</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">▶</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100
+        });
+        
+        const navbar = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Nexus</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #667eea;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+    </style>
+</head>
+<body class="scroll-smooth bg-white">
+    
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-hero rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">TF</span>
+                    </div>
+                    <a href="../index.html" class="font-bold text-xl gradient-text">Nexus</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="../index.html" class="nav-link text-gray-700 hover:text-purple-600">Home</a>
+                    <a href="services.html" class="nav-link text-gray-700 hover:text-purple-600">Services</a>
+                    <a href="about.html" class="nav-link text-gray-700 hover:text-purple-600">About</a>
+                    <a href="blog.html" class="nav-link text-purple-600 font-semibold">Blog</a>
+                    <a href="pricing.html" class="nav-link text-gray-700 hover:text-purple-600">Pricing</a>
+                    <a href="contact.html" class="nav-link text-gray-700 hover:text-purple-600">Contact</a>
+                </div>
+                
+                <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="bg-gradient-to-r from-purple-600 to-pink-600 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-5xl font-bold text-white mb-4">Latest Articles</h1>
+            <p class="text-xl text-purple-100">Stay updated with industry insights and best practices</p>
+        </div>
+    </section>
+    
+    <!-- Articles Grid -->
+    <section class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Article 1 -->
+                <article class="card-hover bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="0">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-400 flex items-center justify-center text-5xl">
+                        📈
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-purple-100 text-purple-800 text-sm px-3 py-1 rounded-full">Growth</span>
+                            <span class="text-gray-500 text-sm">5 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">How to Scale Your Business in 2026</h3>
+                        <p class="text-gray-600 mb-4">Discover proven strategies to accelerate your business growth and achieve your goals faster than ever.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Read more →</a>
+                    </div>
+                </article>
+                
+                <!-- Article 2 -->
+                <article class="card-hover bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-cyan-400 flex items-center justify-center text-5xl">
+                        🔧
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-blue-100 text-blue-800 text-sm px-3 py-1 rounded-full">Technology</span>
+                            <span class="text-gray-500 text-sm">8 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Top Web Development Trends</h3>
+                        <p class="text-gray-600 mb-4">Explore the latest web technologies and frameworks that are shaping the future of web development.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Read more →</a>
+                    </div>
+                </article>
+                
+                <!-- Article 3 -->
+                <article class="card-hover bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-emerald-400 flex items-center justify-center text-5xl">
+                        💡
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-green-100 text-green-800 text-sm px-3 py-1 rounded-full">Insights</span>
+                            <span class="text-gray-500 text-sm">6 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Best Practices for UX Design</h3>
+                        <p class="text-gray-600 mb-4">Learn how to create user experiences that delight and convert visitors into loyal customers.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Read more →</a>
+                    </div>
+                </article>
+                
+                <!-- Article 4 -->
+                <article class="card-hover bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-400 flex items-center justify-center text-5xl">
+                        🚀
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-orange-100 text-orange-800 text-sm px-3 py-1 rounded-full">Startup</span>
+                            <span class="text-gray-500 text-sm">7 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">MVP Development: From Idea to Launch</h3>
+                        <p class="text-gray-600 mb-4">Build and launch your minimum viable product quickly with lean development practices and agile methodologies.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Read more →</a>
+                    </div>
+                </article>
+                
+                <!-- Article 5 -->
+                <article class="card-hover bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="400">
+                    <div class="h-48 bg-gradient-to-br from-indigo-400 to-blue-400 flex items-center justify-center text-5xl">
+                        🔒
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-indigo-100 text-indigo-800 text-sm px-3 py-1 rounded-full">Security</span>
+                            <span class="text-gray-500 text-sm">9 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Cybersecurity Best Practices</h3>
+                        <p class="text-gray-600 mb-4">Protect your business from cyber threats with comprehensive security strategies and implementation.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Read more →</a>
+                    </div>
+                </article>
+                
+                <!-- Article 6 -->
+                <article class="card-hover bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="500">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-rose-400 flex items-center justify-center text-5xl">
+                        🎯
+                    </div>
+                    <div class="p-6">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-pink-100 text-pink-800 text-sm px-3 py-1 rounded-full">Marketing</span>
+                            <span class="text-gray-500 text-sm">6 min read</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Digital Marketing Strategy Guide</h3>
+                        <p class="text-gray-600 mb-4">Master the art of digital marketing with proven strategies to reach and engage your target audience.</p>
+                        <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Read more →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Call to Action -->
+    <section class="py-20 bg-gradient-to-r from-purple-600 to-pink-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <h2 class="text-4xl font-bold text-white mb-6">Subscribe to Our Newsletter</h2>
+            <p class="text-xl text-purple-100 mb-8">
+                Get the latest insights and updates delivered to your inbox.
+            </p>
+            <form class="flex gap-2 max-w-md mx-auto">
+                <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 rounded-lg focus:outline-none">
+                <button type="submit" class="btn-primary text-white px-6 py-3 rounded-lg font-semibold">
+                    Subscribe
+                </button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div data-aos="fade-up">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold">TF</span>
+                        </div>
+                        <span class="font-bold text-lg">Nexus</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Transforming businesses through innovative digital solutions.
+                    </p>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="font-bold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition">Security</a></li>
+                        <li><a href="#" class="hover:text-white transition">Status</a></li>
+                    </ul>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privacy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms</a></li>
+                        <li><a href="#" class="hover:text-white transition">Cookies</a></li>
+                        <li><a href="#" class="hover:text-white transition">License</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-gray-400">© 2026 Nexus. All rights reserved.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">f</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">𝕏</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">in</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">▶</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100
+        });
+        
+        const navbar = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        });
+        
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

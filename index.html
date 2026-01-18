@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus - Digital Solutions</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #667eea;
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23667eea" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,144C960,149,1056,139,1152,133.3C1248,128,1344,128,1392,128L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body class="scroll-smooth bg-white">
+    
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 gradient-hero rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">N</span>
+                    </div>
+                    <a href="index.html" class="font-bold text-xl gradient-text">Nexus</a>
+                </div>
+                
+                <!-- Menu Items -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-700 hover:text-purple-600">Home</a>
+                    <a href="./pages/services.html" class="nav-link text-gray-700 hover:text-purple-600">Services</a>
+                    <a href="./pages/about.html" class="nav-link text-gray-700 hover:text-purple-600">About</a>
+                    <a href="./pages/blog.html" class="nav-link text-gray-700 hover:text-purple-600">Blog</a>
+                    <a href="./pages/pricing.html" class="nav-link text-gray-700 hover:text-purple-600">Pricing</a>
+                    <a href="./pages/contact.html" class="nav-link text-gray-700 hover:text-purple-600">Contact</a>
+                </div>
+                
+                <!-- CTA Button -->
+                <button class="btn-primary text-white px-6 py-2 rounded-lg font-semibold">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                        Digital Solutions for Modern <span class="gradient-text">Business</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Transform your business with cutting-edge technology. We provide innovative solutions that drive growth and success.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="btn-primary text-white px-8 py-3 rounded-lg font-semibold">
+                            Start Free Trial
+                        </button>
+                    <a href="./pages/services.html" class="border-2 border-purple-600 text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-purple-50 transition text-center">
+                        Learn More
+                    </a>
+                    </div>
+                </div>
+                
+                <!-- Right Illustration -->
+                <div data-aos="fade-left" data-aos-duration="1000" class="relative">
+                    <div class="w-full h-96 bg-gradient-to-br from-purple-400 to-pink-400 rounded-2xl opacity-20"></div>
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="text-6xl">🚀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Comprehensive solutions designed to meet all your business needs
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon bg-blue-100 mb-4">💻</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Web Development</h3>
+                    <p class="text-gray-600 mb-4">Custom web solutions built with latest technologies and best practices.</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Learn more →</a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon bg-green-100 mb-4">📱</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">Mobile Apps</h3>
+                    <p class="text-gray-600 mb-4">Powerful mobile applications for iOS and Android platforms.</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Learn more →</a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="card-hover bg-white p-8 rounded-xl shadow-sm border border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon bg-purple-100 mb-4">🎨</div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3">UI/UX Design</h3>
+                    <p class="text-gray-600 mb-4">Beautiful and intuitive designs that enhance user experience.</p>
+                    <a href="#" class="text-purple-600 font-semibold hover:text-purple-800">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section with Cards -->
+    <section id="features" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Why Choose Us</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Discover the features that make us different
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="card-hover bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-xl" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="text-4xl mb-3">⚡</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Fast Performance</h3>
+                    <p class="text-gray-700">Lightning-fast loading speeds optimized for conversion.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="card-hover bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-xl" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="text-4xl mb-3">🔒</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Secure & Reliable</h3>
+                    <p class="text-gray-700">Enterprise-grade security for your peace of mind.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="card-hover bg-gradient-to-br from-pink-50 to-pink-100 p-6 rounded-xl" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="text-4xl mb-3">🎯</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Goal Oriented</h3>
+                    <p class="text-gray-700">Focused solutions that deliver real business results.</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="card-hover bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-xl" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="text-4xl mb-3">🚀</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Scalable Growth</h3>
+                    <p class="text-gray-700">Solutions that grow with your business needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Pricing & Table Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Pricing Plans</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Choose the perfect plan for your business
+                </p>
+            </div>
+            
+            <div class="overflow-x-auto" data-aos="fade-up">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="border-b-2 border-gray-200">
+                            <th class="px-6 py-4 font-bold text-gray-900">Feature</th>
+                            <th class="px-6 py-4 font-bold text-gray-900">Basic</th>
+                            <th class="px-6 py-4 font-bold text-gray-900">Professional</th>
+                            <th class="px-6 py-4 font-bold text-gray-900">Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200 hover:bg-white transition">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Price/Month</td>
+                            <td class="px-6 py-4 text-gray-700">$29</td>
+                            <td class="px-6 py-4 text-gray-700">$79</td>
+                            <td class="px-6 py-4 text-gray-700">Custom</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-white transition">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Users</td>
+                            <td class="px-6 py-4 text-gray-700">Up to 5</td>
+                            <td class="px-6 py-4 text-gray-700">Up to 50</td>
+                            <td class="px-6 py-4 text-gray-700">Unlimited</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-white transition">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Storage</td>
+                            <td class="px-6 py-4 text-gray-700">50GB</td>
+                            <td class="px-6 py-4 text-gray-700">500GB</td>
+                            <td class="px-6 py-4 text-gray-700">Unlimited</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-white transition">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Support</td>
+                            <td class="px-6 py-4 text-gray-700">Email</td>
+                            <td class="px-6 py-4 text-gray-700">Priority</td>
+                            <td class="px-6 py-4 text-gray-700">24/7 Phone</td>
+                        </tr>
+                        <tr class="border-b border-gray-200 hover:bg-white transition">
+                            <td class="px-6 py-4 font-semibold text-gray-900">Analytics</td>
+                            <td class="px-6 py-4 text-gray-700">✓</td>
+                            <td class="px-6 py-4 text-gray-700">✓</td>
+                            <td class="px-6 py-4 text-gray-700">✓</td>
+                        </tr>
+                        <tr class="hover:bg-white transition">
+                            <td class="px-6 py-4 font-semibold text-gray-900">API Access</td>
+                            <td class="px-6 py-4 text-gray-700">✗</td>
+                            <td class="px-6 py-4 text-gray-700">✓</td>
+                            <td class="px-6 py-4 text-gray-700">✓</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Call to Action -->
+    <section class="py-20 bg-gradient-to-r from-purple-600 to-pink-600">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Ready to Transform Your Business?</h2>
+            <p class="text-xl text-purple-100 mb-8">
+                Join hundreds of companies that trust TechFlow for their digital transformation.
+            </p>
+            <a href="contact.html" class="inline-block bg-white text-purple-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
+                Get Started Today
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div data-aos="fade-up">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-purple-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold">TF</span>
+                        </div>
+                        <span class="font-bold text-lg">Nexus</span>
+                    </div>
+                    <p class="text-gray-400">
+                        Transforming businesses through innovative digital solutions.
+                    </p>
+                </div>
+                
+                <!-- Product Links -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h4 class="font-bold mb-4">Product</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Features</a></li>
+                        <li><a href="#" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition">Security</a></li>
+                        <li><a href="#" class="hover:text-white transition">Status</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Company Links -->
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">About</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Legal Links -->
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h4 class="font-bold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition">Privacy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms</a></li>
+                        <li><a href="#" class="hover:text-white transition">Cookies</a></li>
+                        <li><a href="#" class="hover:text-white transition">License</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-gray-400">© 2026 Nexus. All rights reserved.</p>
+                    <div class="flex gap-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">f</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">𝕏</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">in</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition text-2xl">▶</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- AOS Library Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100
+        });
+        
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add scroll animation to navbar
+        const navbar = document.querySelector('nav');
+        let lastScroll = 0;
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+            lastScroll = window.scrollY;
+        });
+        
+        // Form submission
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
